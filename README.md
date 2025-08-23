@@ -1,6 +1,6 @@
-# Landscape Image Colorization Autoencoder
+# Image Colorization Autoencoder
 
-![Black and white to colour](sample_result.png)
+![Black and white to colour](sample_result.jpg)
 
 
 This project implements a **PyTorch-based convolutional autoencoder** for automatic colorization of grayscale landscape images. The model is trained to reconstruct colored images from their grayscale counterparts, learning a data-driven mapping for realistic colorization.
